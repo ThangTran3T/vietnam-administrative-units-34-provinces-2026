@@ -1,0 +1,1176 @@
+{
+  "metadata": {
+    "version": "2026.12",
+    "description": "Bảng ánh xạ (Mapping) đầy đủ 63 tỉnh/thành cũ sang 34 tỉnh/thành mới nhất (12/2026)",
+    "total_old_provinces": 63,
+    "total_new_provinces": 34,
+    "legal_basis": [
+      "Nghị quyết 202/2025/QH15 (Sắp xếp 63 tỉnh thành còn 34 tỉnh thành)",
+      "Quyết định 19/2025/QĐ-TTg (Bảng mã danh mục đơn vị hành chính Việt Nam mới)",
+      "Nghị quyết 30/2026/QH16 (Thành lập Thành phố Đồng Nai trực thuộc TW)",
+      "Nghị quyết 36/2026/QH16 (Thành lập Thành phố Quảng Ninh trực thuộc TW)",
+      "Nghị quyết 39/2026/QH16 (Thành lập Thành phố Bắc Ninh trực thuộc TW)"
+    ],
+    "notes": "Lưu ý các trường hợp sáp nhập nhưng mã tỉnh mới lấy theo tỉnh kia (ví dụ: Lào Cai mới dùng mã 15 của Yên Bái cũ; Quảng Trị mới dùng mã 44 của Quảng Bình cũ; Gia Lai mới dùng mã 52 của Bình Định cũ; Tây Ninh mới dùng mã 80 của Long An cũ; Đồng Tháp mới dùng mã 82 của Tiền Giang cũ; An Giang mới dùng mã 91 của Kiên Giang cũ)."
+  },
+  "provinces_34": [
+    {
+      "code": "01",
+      "name": "Thành phố Hà Nội",
+      "short_name": "Hà Nội",
+      "type": "Thành phố Trung ương",
+      "merged_from": [
+        "01"
+      ]
+    },
+    {
+      "code": "04",
+      "name": "Tỉnh Cao Bằng",
+      "short_name": "Cao Bằng",
+      "type": "Tỉnh",
+      "merged_from": [
+        "04"
+      ]
+    },
+    {
+      "code": "08",
+      "name": "Tỉnh Tuyên Quang",
+      "short_name": "Tuyên Quang",
+      "type": "Tỉnh",
+      "merged_from": [
+        "08",
+        "02"
+      ]
+    },
+    {
+      "code": "11",
+      "name": "Tỉnh Điện Biên",
+      "short_name": "Điện Biên",
+      "type": "Tỉnh",
+      "merged_from": [
+        "11"
+      ]
+    },
+    {
+      "code": "12",
+      "name": "Tỉnh Lai Châu",
+      "short_name": "Lai Châu",
+      "type": "Tỉnh",
+      "merged_from": [
+        "12"
+      ]
+    },
+    {
+      "code": "14",
+      "name": "Tỉnh Sơn La",
+      "short_name": "Sơn La",
+      "type": "Tỉnh",
+      "merged_from": [
+        "14"
+      ]
+    },
+    {
+      "code": "15",
+      "name": "Tỉnh Lào Cai",
+      "short_name": "Lào Cai",
+      "type": "Tỉnh",
+      "merged_from": [
+        "10",
+        "15"
+      ]
+    },
+    {
+      "code": "19",
+      "name": "Tỉnh Thái Nguyên",
+      "short_name": "Thái Nguyên",
+      "type": "Tỉnh",
+      "merged_from": [
+        "19",
+        "06"
+      ]
+    },
+    {
+      "code": "20",
+      "name": "Tỉnh Lạng Sơn",
+      "short_name": "Lạng Sơn",
+      "type": "Tỉnh",
+      "merged_from": [
+        "20"
+      ]
+    },
+    {
+      "code": "22",
+      "name": "Thành phố Quảng Ninh",
+      "short_name": "Quảng Ninh",
+      "type": "Thành phố Trung ương",
+      "merged_from": [
+        "22"
+      ]
+    },
+    {
+      "code": "24",
+      "name": "Thành phố Bắc Ninh",
+      "short_name": "Bắc Ninh",
+      "type": "Thành phố Trung ương",
+      "merged_from": [
+        "24",
+        "27"
+      ]
+    },
+    {
+      "code": "25",
+      "name": "Tỉnh Phú Thọ",
+      "short_name": "Phú Thọ",
+      "type": "Tỉnh",
+      "merged_from": [
+        "25",
+        "17",
+        "26"
+      ]
+    },
+    {
+      "code": "31",
+      "name": "Thành phố Hải Phòng",
+      "short_name": "Hải Phòng",
+      "type": "Thành phố Trung ương",
+      "merged_from": [
+        "31",
+        "30"
+      ]
+    },
+    {
+      "code": "33",
+      "name": "Tỉnh Hưng Yên",
+      "short_name": "Hưng Yên",
+      "type": "Tỉnh",
+      "merged_from": [
+        "33",
+        "34"
+      ]
+    },
+    {
+      "code": "37",
+      "name": "Tỉnh Ninh Bình",
+      "short_name": "Ninh Bình",
+      "type": "Tỉnh",
+      "merged_from": [
+        "37",
+        "35",
+        "36"
+      ]
+    },
+    {
+      "code": "38",
+      "name": "Tỉnh Thanh Hóa",
+      "short_name": "Thanh Hóa",
+      "type": "Tỉnh",
+      "merged_from": [
+        "38"
+      ]
+    },
+    {
+      "code": "40",
+      "name": "Tỉnh Nghệ An",
+      "short_name": "Nghệ An",
+      "type": "Tỉnh",
+      "merged_from": [
+        "40"
+      ]
+    },
+    {
+      "code": "42",
+      "name": "Tỉnh Hà Tĩnh",
+      "short_name": "Hà Tĩnh",
+      "type": "Tỉnh",
+      "merged_from": [
+        "42"
+      ]
+    },
+    {
+      "code": "44",
+      "name": "Tỉnh Quảng Trị",
+      "short_name": "Quảng Trị",
+      "type": "Tỉnh",
+      "merged_from": [
+        "45",
+        "44"
+      ]
+    },
+    {
+      "code": "46",
+      "name": "Thành phố Huế",
+      "short_name": "Huế",
+      "type": "Thành phố Trung ương",
+      "merged_from": [
+        "46"
+      ]
+    },
+    {
+      "code": "48",
+      "name": "Thành phố Đà Nẵng",
+      "short_name": "Đà Nẵng",
+      "type": "Thành phố Trung ương",
+      "merged_from": [
+        "48",
+        "49"
+      ]
+    },
+    {
+      "code": "51",
+      "name": "Tỉnh Quảng Ngãi",
+      "short_name": "Quảng Ngãi",
+      "type": "Tỉnh",
+      "merged_from": [
+        "51",
+        "62"
+      ]
+    },
+    {
+      "code": "52",
+      "name": "Tỉnh Gia Lai",
+      "short_name": "Gia Lai",
+      "type": "Tỉnh",
+      "merged_from": [
+        "64",
+        "52"
+      ]
+    },
+    {
+      "code": "56",
+      "name": "Tỉnh Khánh Hòa",
+      "short_name": "Khánh Hòa",
+      "type": "Tỉnh",
+      "merged_from": [
+        "56",
+        "58"
+      ]
+    },
+    {
+      "code": "66",
+      "name": "Tỉnh Đắk Lắk",
+      "short_name": "Đắk Lắk",
+      "type": "Tỉnh",
+      "merged_from": [
+        "66",
+        "54"
+      ]
+    },
+    {
+      "code": "68",
+      "name": "Tỉnh Lâm Đồng",
+      "short_name": "Lâm Đồng",
+      "type": "Tỉnh",
+      "merged_from": [
+        "68",
+        "60",
+        "67"
+      ]
+    },
+    {
+      "code": "75",
+      "name": "Thành phố Đồng Nai",
+      "short_name": "Đồng Nai",
+      "type": "Thành phố Trung ương",
+      "merged_from": [
+        "75",
+        "70"
+      ]
+    },
+    {
+      "code": "79",
+      "name": "Thành phố Hồ Chí Minh",
+      "short_name": "Hồ Chí Minh",
+      "type": "Thành phố Trung ương",
+      "merged_from": [
+        "79",
+        "74",
+        "77"
+      ]
+    },
+    {
+      "code": "80",
+      "name": "Tỉnh Tây Ninh",
+      "short_name": "Tây Ninh",
+      "type": "Tỉnh",
+      "merged_from": [
+        "72",
+        "80"
+      ]
+    },
+    {
+      "code": "82",
+      "name": "Tỉnh Đồng Tháp",
+      "short_name": "Đồng Tháp",
+      "type": "Tỉnh",
+      "merged_from": [
+        "87",
+        "82"
+      ]
+    },
+    {
+      "code": "86",
+      "name": "Tỉnh Vĩnh Long",
+      "short_name": "Vĩnh Long",
+      "type": "Tỉnh",
+      "merged_from": [
+        "86",
+        "83",
+        "84"
+      ]
+    },
+    {
+      "code": "91",
+      "name": "Tỉnh An Giang",
+      "short_name": "An Giang",
+      "type": "Tỉnh",
+      "merged_from": [
+        "89",
+        "91"
+      ]
+    },
+    {
+      "code": "92",
+      "name": "Thành phố Cần Thơ",
+      "short_name": "Cần Thơ",
+      "type": "Thành phố Trung ương",
+      "merged_from": [
+        "92",
+        "93",
+        "94"
+      ]
+    },
+    {
+      "code": "96",
+      "name": "Tỉnh Cà Mau",
+      "short_name": "Cà Mau",
+      "type": "Tỉnh",
+      "merged_from": [
+        "96",
+        "95"
+      ]
+    }
+  ],
+  "mapping_63_to_34_list": [
+    {
+      "old_code": "01",
+      "old_name": "Thành phố Hà Nội",
+      "new_code": "01",
+      "new_name": "Thành phố Hà Nội",
+      "status": "unchanged"
+    },
+    {
+      "old_code": "02",
+      "old_name": "Tỉnh Hà Giang",
+      "new_code": "08",
+      "new_name": "Tỉnh Tuyên Quang",
+      "status": "merged"
+    },
+    {
+      "old_code": "04",
+      "old_name": "Tỉnh Cao Bằng",
+      "new_code": "04",
+      "new_name": "Tỉnh Cao Bằng",
+      "status": "unchanged"
+    },
+    {
+      "old_code": "06",
+      "old_name": "Tỉnh Bắc Kạn",
+      "new_code": "19",
+      "new_name": "Tỉnh Thái Nguyên",
+      "status": "merged"
+    },
+    {
+      "old_code": "08",
+      "old_name": "Tỉnh Tuyên Quang",
+      "new_code": "08",
+      "new_name": "Tỉnh Tuyên Quang",
+      "status": "merged_host"
+    },
+    {
+      "old_code": "10",
+      "old_name": "Tỉnh Lào Cai",
+      "new_code": "15",
+      "new_name": "Tỉnh Lào Cai",
+      "status": "merged_code_changed"
+    },
+    {
+      "old_code": "11",
+      "old_name": "Tỉnh Điện Biên",
+      "new_code": "11",
+      "new_name": "Tỉnh Điện Biên",
+      "status": "unchanged"
+    },
+    {
+      "old_code": "12",
+      "old_name": "Tỉnh Lai Châu",
+      "new_code": "12",
+      "new_name": "Tỉnh Lai Châu",
+      "status": "unchanged"
+    },
+    {
+      "old_code": "14",
+      "old_name": "Tỉnh Sơn La",
+      "new_code": "14",
+      "new_name": "Tỉnh Sơn La",
+      "status": "unchanged"
+    },
+    {
+      "old_code": "15",
+      "old_name": "Tỉnh Yên Bái",
+      "new_code": "15",
+      "new_name": "Tỉnh Lào Cai",
+      "status": "merged"
+    },
+    {
+      "old_code": "17",
+      "old_name": "Tỉnh Hòa Bình",
+      "new_code": "25",
+      "new_name": "Tỉnh Phú Thọ",
+      "status": "merged"
+    },
+    {
+      "old_code": "19",
+      "old_name": "Tỉnh Thái Nguyên",
+      "new_code": "19",
+      "new_name": "Tỉnh Thái Nguyên",
+      "status": "merged_host"
+    },
+    {
+      "old_code": "20",
+      "old_name": "Tỉnh Lạng Sơn",
+      "new_code": "20",
+      "new_name": "Tỉnh Lạng Sơn",
+      "status": "unchanged"
+    },
+    {
+      "old_code": "22",
+      "old_name": "Tỉnh Quảng Ninh",
+      "new_code": "22",
+      "new_name": "Thành phố Quảng Ninh",
+      "status": "upgraded_city"
+    },
+    {
+      "old_code": "24",
+      "old_name": "Tỉnh Bắc Giang",
+      "new_code": "24",
+      "new_name": "Thành phố Bắc Ninh",
+      "status": "merged_upgraded_city"
+    },
+    {
+      "old_code": "25",
+      "old_name": "Tỉnh Phú Thọ",
+      "new_code": "25",
+      "new_name": "Tỉnh Phú Thọ",
+      "status": "merged_host"
+    },
+    {
+      "old_code": "26",
+      "old_name": "Tỉnh Vĩnh Phúc",
+      "new_code": "25",
+      "new_name": "Tỉnh Phú Thọ",
+      "status": "merged"
+    },
+    {
+      "old_code": "27",
+      "old_name": "Tỉnh Bắc Ninh",
+      "new_code": "24",
+      "new_name": "Thành phố Bắc Ninh",
+      "status": "merged_upgraded_city"
+    },
+    {
+      "old_code": "30",
+      "old_name": "Tỉnh Hải Dương",
+      "new_code": "31",
+      "new_name": "Thành phố Hải Phòng",
+      "status": "merged"
+    },
+    {
+      "old_code": "31",
+      "old_name": "Thành phố Hải Phòng",
+      "new_code": "31",
+      "new_name": "Thành phố Hải Phòng",
+      "status": "merged_host"
+    },
+    {
+      "old_code": "33",
+      "old_name": "Tỉnh Hưng Yên",
+      "new_code": "33",
+      "new_name": "Tỉnh Hưng Yên",
+      "status": "merged_host"
+    },
+    {
+      "old_code": "34",
+      "old_name": "Tỉnh Thái Bình",
+      "new_code": "33",
+      "new_name": "Tỉnh Hưng Yên",
+      "status": "merged"
+    },
+    {
+      "old_code": "35",
+      "old_name": "Tỉnh Hà Nam",
+      "new_code": "37",
+      "new_name": "Tỉnh Ninh Bình",
+      "status": "merged"
+    },
+    {
+      "old_code": "36",
+      "old_name": "Tỉnh Nam Định",
+      "new_code": "37",
+      "new_name": "Tỉnh Ninh Bình",
+      "status": "merged"
+    },
+    {
+      "old_code": "37",
+      "old_name": "Tỉnh Ninh Bình",
+      "new_code": "37",
+      "new_name": "Tỉnh Ninh Bình",
+      "status": "merged_host"
+    },
+    {
+      "old_code": "38",
+      "old_name": "Tỉnh Thanh Hóa",
+      "new_code": "38",
+      "new_name": "Tỉnh Thanh Hóa",
+      "status": "unchanged"
+    },
+    {
+      "old_code": "40",
+      "old_name": "Tỉnh Nghệ An",
+      "new_code": "40",
+      "new_name": "Tỉnh Nghệ An",
+      "status": "unchanged"
+    },
+    {
+      "old_code": "42",
+      "old_name": "Tỉnh Hà Tĩnh",
+      "new_code": "42",
+      "new_name": "Tỉnh Hà Tĩnh",
+      "status": "unchanged"
+    },
+    {
+      "old_code": "44",
+      "old_name": "Tỉnh Quảng Bình",
+      "new_code": "44",
+      "new_name": "Tỉnh Quảng Trị",
+      "status": "merged_code_kept"
+    },
+    {
+      "old_code": "45",
+      "old_name": "Tỉnh Quảng Trị",
+      "new_code": "44",
+      "new_name": "Tỉnh Quảng Trị",
+      "status": "merged_code_changed"
+    },
+    {
+      "old_code": "46",
+      "old_name": "Thành phố Huế",
+      "new_code": "46",
+      "new_name": "Thành phố Huế",
+      "status": "unchanged"
+    },
+    {
+      "old_code": "48",
+      "old_name": "Thành phố Đà Nẵng",
+      "new_code": "48",
+      "new_name": "Thành phố Đà Nẵng",
+      "status": "merged_host"
+    },
+    {
+      "old_code": "49",
+      "old_name": "Tỉnh Quảng Nam",
+      "new_code": "48",
+      "new_name": "Thành phố Đà Nẵng",
+      "status": "merged"
+    },
+    {
+      "old_code": "51",
+      "old_name": "Tỉnh Quảng Ngãi",
+      "new_code": "51",
+      "new_name": "Tỉnh Quảng Ngãi",
+      "status": "merged_host"
+    },
+    {
+      "old_code": "52",
+      "old_name": "Tỉnh Bình Định",
+      "new_code": "52",
+      "new_name": "Tỉnh Gia Lai",
+      "status": "merged_code_kept"
+    },
+    {
+      "old_code": "54",
+      "old_name": "Tỉnh Phú Yên",
+      "new_code": "66",
+      "new_name": "Tỉnh Đắk Lắk",
+      "status": "merged"
+    },
+    {
+      "old_code": "56",
+      "old_name": "Tỉnh Khánh Hòa",
+      "new_code": "56",
+      "new_name": "Tỉnh Khánh Hòa",
+      "status": "merged_host"
+    },
+    {
+      "old_code": "58",
+      "old_name": "Tỉnh Ninh Thuận",
+      "new_code": "56",
+      "new_name": "Tỉnh Khánh Hòa",
+      "status": "merged"
+    },
+    {
+      "old_code": "60",
+      "old_name": "Tỉnh Bình Thuận",
+      "new_code": "68",
+      "new_name": "Tỉnh Lâm Đồng",
+      "status": "merged"
+    },
+    {
+      "old_code": "62",
+      "old_name": "Tỉnh Kon Tum",
+      "new_code": "51",
+      "new_name": "Tỉnh Quảng Ngãi",
+      "status": "merged"
+    },
+    {
+      "old_code": "64",
+      "old_name": "Tỉnh Gia Lai",
+      "new_code": "52",
+      "new_name": "Tỉnh Gia Lai",
+      "status": "merged_code_changed"
+    },
+    {
+      "old_code": "66",
+      "old_name": "Tỉnh Đắk Lắk",
+      "new_code": "66",
+      "new_name": "Tỉnh Đắk Lắk",
+      "status": "merged_host"
+    },
+    {
+      "old_code": "67",
+      "old_name": "Tỉnh Đắk Nông",
+      "new_code": "68",
+      "new_name": "Tỉnh Lâm Đồng",
+      "status": "merged"
+    },
+    {
+      "old_code": "68",
+      "old_name": "Tỉnh Lâm Đồng",
+      "new_code": "68",
+      "new_name": "Tỉnh Lâm Đồng",
+      "status": "merged_host"
+    },
+    {
+      "old_code": "70",
+      "old_name": "Tỉnh Bình Phước",
+      "new_code": "75",
+      "new_name": "Thành phố Đồng Nai",
+      "status": "merged_upgraded_city"
+    },
+    {
+      "old_code": "72",
+      "old_name": "Tỉnh Tây Ninh",
+      "new_code": "80",
+      "new_name": "Tỉnh Tây Ninh",
+      "status": "merged_code_changed"
+    },
+    {
+      "old_code": "74",
+      "old_name": "Tỉnh Bình Dương",
+      "new_code": "79",
+      "new_name": "Thành phố Hồ Chí Minh",
+      "status": "merged"
+    },
+    {
+      "old_code": "75",
+      "old_name": "Tỉnh Đồng Nai",
+      "new_code": "75",
+      "new_name": "Thành phố Đồng Nai",
+      "status": "merged_upgraded_city"
+    },
+    {
+      "old_code": "77",
+      "old_name": "Tỉnh Bà Rịa - Vũng Tàu",
+      "new_code": "79",
+      "new_name": "Thành phố Hồ Chí Minh",
+      "status": "merged"
+    },
+    {
+      "old_code": "79",
+      "old_name": "Thành phố Hồ Chí Minh",
+      "new_code": "79",
+      "new_name": "Thành phố Hồ Chí Minh",
+      "status": "merged_host"
+    },
+    {
+      "old_code": "80",
+      "old_name": "Tỉnh Long An",
+      "new_code": "80",
+      "new_name": "Tỉnh Tây Ninh",
+      "status": "merged_code_kept"
+    },
+    {
+      "old_code": "82",
+      "old_name": "Tỉnh Tiền Giang",
+      "new_code": "82",
+      "new_name": "Tỉnh Đồng Tháp",
+      "status": "merged_code_kept"
+    },
+    {
+      "old_code": "83",
+      "old_name": "Tỉnh Bến Tre",
+      "new_code": "86",
+      "new_name": "Tỉnh Vĩnh Long",
+      "status": "merged"
+    },
+    {
+      "old_code": "84",
+      "old_name": "Tỉnh Trà Vinh",
+      "new_code": "86",
+      "new_name": "Tỉnh Vĩnh Long",
+      "status": "merged"
+    },
+    {
+      "old_code": "86",
+      "old_name": "Tỉnh Vĩnh Long",
+      "new_code": "86",
+      "new_name": "Tỉnh Vĩnh Long",
+      "status": "merged_host"
+    },
+    {
+      "old_code": "87",
+      "old_name": "Tỉnh Đồng Tháp",
+      "new_code": "82",
+      "new_name": "Tỉnh Đồng Tháp",
+      "status": "merged_code_changed"
+    },
+    {
+      "old_code": "89",
+      "old_name": "Tỉnh An Giang",
+      "new_code": "91",
+      "new_name": "Tỉnh An Giang",
+      "status": "merged_code_changed"
+    },
+    {
+      "old_code": "91",
+      "old_name": "Tỉnh Kiên Giang",
+      "new_code": "91",
+      "new_name": "Tỉnh An Giang",
+      "status": "merged_code_kept"
+    },
+    {
+      "old_code": "92",
+      "old_name": "Thành phố Cần Thơ",
+      "new_code": "92",
+      "new_name": "Thành phố Cần Thơ",
+      "status": "merged_host"
+    },
+    {
+      "old_code": "93",
+      "old_name": "Tỉnh Hậu Giang",
+      "new_code": "92",
+      "new_name": "Thành phố Cần Thơ",
+      "status": "merged"
+    },
+    {
+      "old_code": "94",
+      "old_name": "Tỉnh Sóc Trăng",
+      "new_code": "92",
+      "new_name": "Thành phố Cần Thơ",
+      "status": "merged"
+    },
+    {
+      "old_code": "95",
+      "old_name": "Tỉnh Bạc Liêu",
+      "new_code": "96",
+      "new_name": "Tỉnh Cà Mau",
+      "status": "merged"
+    },
+    {
+      "old_code": "96",
+      "old_name": "Tỉnh Cà Mau",
+      "new_code": "96",
+      "new_name": "Tỉnh Cà Mau",
+      "status": "merged_host"
+    }
+  ],
+  "mapping_63_to_34_lookup": {
+    "01": {
+      "old_name": "Thành phố Hà Nội",
+      "new_code": "01",
+      "new_name": "Thành phố Hà Nội",
+      "status": "unchanged"
+    },
+    "02": {
+      "old_name": "Tỉnh Hà Giang",
+      "new_code": "08",
+      "new_name": "Tỉnh Tuyên Quang",
+      "status": "merged"
+    },
+    "04": {
+      "old_name": "Tỉnh Cao Bằng",
+      "new_code": "04",
+      "new_name": "Tỉnh Cao Bằng",
+      "status": "unchanged"
+    },
+    "06": {
+      "old_name": "Tỉnh Bắc Kạn",
+      "new_code": "19",
+      "new_name": "Tỉnh Thái Nguyên",
+      "status": "merged"
+    },
+    "08": {
+      "old_name": "Tỉnh Tuyên Quang",
+      "new_code": "08",
+      "new_name": "Tỉnh Tuyên Quang",
+      "status": "merged_host"
+    },
+    "10": {
+      "old_name": "Tỉnh Lào Cai",
+      "new_code": "15",
+      "new_name": "Tỉnh Lào Cai",
+      "status": "merged_code_changed"
+    },
+    "11": {
+      "old_name": "Tỉnh Điện Biên",
+      "new_code": "11",
+      "new_name": "Tỉnh Điện Biên",
+      "status": "unchanged"
+    },
+    "12": {
+      "old_name": "Tỉnh Lai Châu",
+      "new_code": "12",
+      "new_name": "Tỉnh Lai Châu",
+      "status": "unchanged"
+    },
+    "14": {
+      "old_name": "Tỉnh Sơn La",
+      "new_code": "14",
+      "new_name": "Tỉnh Sơn La",
+      "status": "unchanged"
+    },
+    "15": {
+      "old_name": "Tỉnh Yên Bái",
+      "new_code": "15",
+      "new_name": "Tỉnh Lào Cai",
+      "status": "merged"
+    },
+    "17": {
+      "old_name": "Tỉnh Hòa Bình",
+      "new_code": "25",
+      "new_name": "Tỉnh Phú Thọ",
+      "status": "merged"
+    },
+    "19": {
+      "old_name": "Tỉnh Thái Nguyên",
+      "new_code": "19",
+      "new_name": "Tỉnh Thái Nguyên",
+      "status": "merged_host"
+    },
+    "20": {
+      "old_name": "Tỉnh Lạng Sơn",
+      "new_code": "20",
+      "new_name": "Tỉnh Lạng Sơn",
+      "status": "unchanged"
+    },
+    "22": {
+      "old_name": "Tỉnh Quảng Ninh",
+      "new_code": "22",
+      "new_name": "Thành phố Quảng Ninh",
+      "status": "upgraded_city"
+    },
+    "24": {
+      "old_name": "Tỉnh Bắc Giang",
+      "new_code": "24",
+      "new_name": "Thành phố Bắc Ninh",
+      "status": "merged_upgraded_city"
+    },
+    "25": {
+      "old_name": "Tỉnh Phú Thọ",
+      "new_code": "25",
+      "new_name": "Tỉnh Phú Thọ",
+      "status": "merged_host"
+    },
+    "26": {
+      "old_name": "Tỉnh Vĩnh Phúc",
+      "new_code": "25",
+      "new_name": "Tỉnh Phú Thọ",
+      "status": "merged"
+    },
+    "27": {
+      "old_name": "Tỉnh Bắc Ninh",
+      "new_code": "24",
+      "new_name": "Thành phố Bắc Ninh",
+      "status": "merged_upgraded_city"
+    },
+    "30": {
+      "old_name": "Tỉnh Hải Dương",
+      "new_code": "31",
+      "new_name": "Thành phố Hải Phòng",
+      "status": "merged"
+    },
+    "31": {
+      "old_name": "Thành phố Hải Phòng",
+      "new_code": "31",
+      "new_name": "Thành phố Hải Phòng",
+      "status": "merged_host"
+    },
+    "33": {
+      "old_name": "Tỉnh Hưng Yên",
+      "new_code": "33",
+      "new_name": "Tỉnh Hưng Yên",
+      "status": "merged_host"
+    },
+    "34": {
+      "old_name": "Tỉnh Thái Bình",
+      "new_code": "33",
+      "new_name": "Tỉnh Hưng Yên",
+      "status": "merged"
+    },
+    "35": {
+      "old_name": "Tỉnh Hà Nam",
+      "new_code": "37",
+      "new_name": "Tỉnh Ninh Bình",
+      "status": "merged"
+    },
+    "36": {
+      "old_name": "Tỉnh Nam Định",
+      "new_code": "37",
+      "new_name": "Tỉnh Ninh Bình",
+      "status": "merged"
+    },
+    "37": {
+      "old_name": "Tỉnh Ninh Bình",
+      "new_code": "37",
+      "new_name": "Tỉnh Ninh Bình",
+      "status": "merged_host"
+    },
+    "38": {
+      "old_name": "Tỉnh Thanh Hóa",
+      "new_code": "38",
+      "new_name": "Tỉnh Thanh Hóa",
+      "status": "unchanged"
+    },
+    "40": {
+      "old_name": "Tỉnh Nghệ An",
+      "new_code": "40",
+      "new_name": "Tỉnh Nghệ An",
+      "status": "unchanged"
+    },
+    "42": {
+      "old_name": "Tỉnh Hà Tĩnh",
+      "new_code": "42",
+      "new_name": "Tỉnh Hà Tĩnh",
+      "status": "unchanged"
+    },
+    "44": {
+      "old_name": "Tỉnh Quảng Bình",
+      "new_code": "44",
+      "new_name": "Tỉnh Quảng Trị",
+      "status": "merged_code_kept"
+    },
+    "45": {
+      "old_name": "Tỉnh Quảng Trị",
+      "new_code": "44",
+      "new_name": "Tỉnh Quảng Trị",
+      "status": "merged_code_changed"
+    },
+    "46": {
+      "old_name": "Thành phố Huế",
+      "new_code": "46",
+      "new_name": "Thành phố Huế",
+      "status": "unchanged"
+    },
+    "48": {
+      "old_name": "Thành phố Đà Nẵng",
+      "new_code": "48",
+      "new_name": "Thành phố Đà Nẵng",
+      "status": "merged_host"
+    },
+    "49": {
+      "old_name": "Tỉnh Quảng Nam",
+      "new_code": "48",
+      "new_name": "Thành phố Đà Nẵng",
+      "status": "merged"
+    },
+    "51": {
+      "old_name": "Tỉnh Quảng Ngãi",
+      "new_code": "51",
+      "new_name": "Tỉnh Quảng Ngãi",
+      "status": "merged_host"
+    },
+    "52": {
+      "old_name": "Tỉnh Bình Định",
+      "new_code": "52",
+      "new_name": "Tỉnh Gia Lai",
+      "status": "merged_code_kept"
+    },
+    "54": {
+      "old_name": "Tỉnh Phú Yên",
+      "new_code": "66",
+      "new_name": "Tỉnh Đắk Lắk",
+      "status": "merged"
+    },
+    "56": {
+      "old_name": "Tỉnh Khánh Hòa",
+      "new_code": "56",
+      "new_name": "Tỉnh Khánh Hòa",
+      "status": "merged_host"
+    },
+    "58": {
+      "old_name": "Tỉnh Ninh Thuận",
+      "new_code": "56",
+      "new_name": "Tỉnh Khánh Hòa",
+      "status": "merged"
+    },
+    "60": {
+      "old_name": "Tỉnh Bình Thuận",
+      "new_code": "68",
+      "new_name": "Tỉnh Lâm Đồng",
+      "status": "merged"
+    },
+    "62": {
+      "old_name": "Tỉnh Kon Tum",
+      "new_code": "51",
+      "new_name": "Tỉnh Quảng Ngãi",
+      "status": "merged"
+    },
+    "64": {
+      "old_name": "Tỉnh Gia Lai",
+      "new_code": "52",
+      "new_name": "Tỉnh Gia Lai",
+      "status": "merged_code_changed"
+    },
+    "66": {
+      "old_name": "Tỉnh Đắk Lắk",
+      "new_code": "66",
+      "new_name": "Tỉnh Đắk Lắk",
+      "status": "merged_host"
+    },
+    "67": {
+      "old_name": "Tỉnh Đắk Nông",
+      "new_code": "68",
+      "new_name": "Tỉnh Lâm Đồng",
+      "status": "merged"
+    },
+    "68": {
+      "old_name": "Tỉnh Lâm Đồng",
+      "new_code": "68",
+      "new_name": "Tỉnh Lâm Đồng",
+      "status": "merged_host"
+    },
+    "70": {
+      "old_name": "Tỉnh Bình Phước",
+      "new_code": "75",
+      "new_name": "Thành phố Đồng Nai",
+      "status": "merged_upgraded_city"
+    },
+    "72": {
+      "old_name": "Tỉnh Tây Ninh",
+      "new_code": "80",
+      "new_name": "Tỉnh Tây Ninh",
+      "status": "merged_code_changed"
+    },
+    "74": {
+      "old_name": "Tỉnh Bình Dương",
+      "new_code": "79",
+      "new_name": "Thành phố Hồ Chí Minh",
+      "status": "merged"
+    },
+    "75": {
+      "old_name": "Tỉnh Đồng Nai",
+      "new_code": "75",
+      "new_name": "Thành phố Đồng Nai",
+      "status": "merged_upgraded_city"
+    },
+    "77": {
+      "old_name": "Tỉnh Bà Rịa - Vũng Tàu",
+      "new_code": "79",
+      "new_name": "Thành phố Hồ Chí Minh",
+      "status": "merged"
+    },
+    "79": {
+      "old_name": "Thành phố Hồ Chí Minh",
+      "new_code": "79",
+      "new_name": "Thành phố Hồ Chí Minh",
+      "status": "merged_host"
+    },
+    "80": {
+      "old_name": "Tỉnh Long An",
+      "new_code": "80",
+      "new_name": "Tỉnh Tây Ninh",
+      "status": "merged_code_kept"
+    },
+    "82": {
+      "old_name": "Tỉnh Tiền Giang",
+      "new_code": "82",
+      "new_name": "Tỉnh Đồng Tháp",
+      "status": "merged_code_kept"
+    },
+    "83": {
+      "old_name": "Tỉnh Bến Tre",
+      "new_code": "86",
+      "new_name": "Tỉnh Vĩnh Long",
+      "status": "merged"
+    },
+    "84": {
+      "old_name": "Tỉnh Trà Vinh",
+      "new_code": "86",
+      "new_name": "Tỉnh Vĩnh Long",
+      "status": "merged"
+    },
+    "86": {
+      "old_name": "Tỉnh Vĩnh Long",
+      "new_code": "86",
+      "new_name": "Tỉnh Vĩnh Long",
+      "status": "merged_host"
+    },
+    "87": {
+      "old_name": "Tỉnh Đồng Tháp",
+      "new_code": "82",
+      "new_name": "Tỉnh Đồng Tháp",
+      "status": "merged_code_changed"
+    },
+    "89": {
+      "old_name": "Tỉnh An Giang",
+      "new_code": "91",
+      "new_name": "Tỉnh An Giang",
+      "status": "merged_code_changed"
+    },
+    "91": {
+      "old_name": "Tỉnh Kiên Giang",
+      "new_code": "91",
+      "new_name": "Tỉnh An Giang",
+      "status": "merged_code_kept"
+    },
+    "92": {
+      "old_name": "Thành phố Cần Thơ",
+      "new_code": "92",
+      "new_name": "Thành phố Cần Thơ",
+      "status": "merged_host"
+    },
+    "93": {
+      "old_name": "Tỉnh Hậu Giang",
+      "new_code": "92",
+      "new_name": "Thành phố Cần Thơ",
+      "status": "merged"
+    },
+    "94": {
+      "old_name": "Tỉnh Sóc Trăng",
+      "new_code": "92",
+      "new_name": "Thành phố Cần Thơ",
+      "status": "merged"
+    },
+    "95": {
+      "old_name": "Tỉnh Bạc Liêu",
+      "new_code": "96",
+      "new_name": "Tỉnh Cà Mau",
+      "status": "merged"
+    },
+    "96": {
+      "old_name": "Tỉnh Cà Mau",
+      "new_code": "96",
+      "new_name": "Tỉnh Cà Mau",
+      "status": "merged_host"
+    }
+  }
+}
